@@ -1,5 +1,5 @@
 # Käyttäjien massaluonti CSV-tiedostosta
-image
+<img width="893" height="192" alt="image" src="https://github.com/user-attachments/assets/7f5ee30e-08b5-491f-b201-e65ef9759a3f" />
 
 ```shell
 # Skripti, jolla luodaan käyttäjätilit CSV-tiedostosta
@@ -16,7 +16,7 @@ $UserData | New-ADUser -AccountPassword $Password -Enabled 1
 ```
 
 ## Käyttäjien lisääminen ryhmään CSV-tiedostosta
-image
+<img width="738" height="224" alt="image" src="https://github.com/user-attachments/assets/4d3ea651-973a-4c92-a34d-c06af282b01e" />
 
 ```shell
 # Luodaan uusi ryhmä projektille
@@ -46,7 +46,7 @@ foreach($Jäsen in $JäsenLista)
 ```
 
 ## Käyttäjien poistaminen CSV-tiedoston perusteella
-image
+<img width="855" height="214" alt="image" src="https://github.com/user-attachments/assets/b652fc97-b32d-4ebd-91e8-deefe4217aef" />
 
 ```shell
 # Poistetaan AD:n käyttäjätilejä CSV-tiedoston perusteella
